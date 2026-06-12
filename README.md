@@ -1,4 +1,4 @@
-# Astra Cognix Solutions Pvt Ltd — Corporate Website
+# Astra Cognix Solutions Pvt Ltd — Corporate Website DEMO
 
 Premium, frontend-only corporate IT company website built with React, Tailwind CSS, and Framer Motion.
 
