@@ -4,28 +4,6 @@ Premium, frontend-only corporate IT company website built with React, Tailwind C
 
 
 
-Open [http://localhost:5173](http://localhost:5173)
-
-## Build for Production
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── layout/       # Navbar, Footer, WhatsApp
-│   ├── sections/     # Page sections (Hero, About, etc.)
-│   └── ui/           # Reusable UI (Button, Logo, etc.)
-├── data/             # Static content
-├── App.jsx
-├── main.jsx
-└── index.css
-```
 
 ## Features
 
