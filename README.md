@@ -2,20 +2,7 @@
 
 Premium, frontend-only corporate IT company website built with React, Tailwind CSS, and Framer Motion.
 
-## Tech Stack
 
-- **React** (Vite)
-- **Tailwind CSS v4**
-- **Framer Motion** — scroll reveal, hover, floating animations
-- **React Icons**
-- No backend, database, or APIs
-
-## Getting Started
-
-```bash
-npm install
-npm run dev
-```
 
 Open [http://localhost:5173](http://localhost:5173)
 
